@@ -2,4 +2,8 @@
 This is for testing 
 
 
-yoo wtf are u doing can u see my fucking code
+name = input("Enter ur name here> ")
+if name != "John":
+  print("So sad only John are allowed")
+else:
+  print("Okay welcome John")
